@@ -117,3 +117,6 @@ A comunicação com o banco de dados é feita utilizando JPA e Hibernate. As ope
 ### Portal do cliente
 
 ![Portal do cliente](docs/imagens/portal-cliente.png)
+
+
+Eduardo Coleraux França - IFRS Campus Ibirubá
